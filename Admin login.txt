@@ -1,0 +1,7 @@
+Admin login
+email: ayandamichelle@gmail.com
+password:admnin01
+
+user
+email:wilfred@gmail.com
+password: 123456
