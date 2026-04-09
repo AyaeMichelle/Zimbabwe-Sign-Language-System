@@ -46,5 +46,7 @@ dist/
 *.sw?
 
 # Model files (IMPORTANT)
-model/
+model/Collectd_images/
 processed_gesture
+admin login.txt
+Ayanda Michelle Mumba Capstone 2.pdf
